@@ -2,41 +2,35 @@
 * {
     box-sizing: border-box;
 }
-
 body {
-    margin: 0;
-    padding: 20px;
     background: #222;
-    font-family: Arial, sans-serif;
+    font-family: Arial;
 }
 .container {
     width: 360px;
     max-width: 100%;
     margin: auto;
     background: white;
-    border: 4px solid white;
+    padding: 5px;
 }
 header {
     background: #0754bd;
-    padding: 8px;
+    padding: 10px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-.logo {
-    background: #ffdf35;
-    border-radius: 50%;
+header h2 {
+    background: #ffe34c;
     padding: 8px;
-    font-weight: bold;
+    border-radius: 50%;
 }
-hav a {
-    background: #ffdf35;
+nav a {
+    background: #ffe34c;
     color: black;
     text-decoration: none;
     font-size: 10px;
-    font-weight: bold;
     padding: 4px;
-    margin: 2px;
 }
 .principal {
     display: flex;
@@ -44,140 +38,91 @@ hav a {
     padding: 10px;
 }
 .foto {
-    background: #ffe34c;
     width: 45%;
-    min-height: 130px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    font-size: 19px;
-    font-weight: bold;
+    height: 150px;
+    overflow: hidden;
+}
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 .info {
     width: 55%;
-}
-.amarelo {
     background: #ffe34c;
-    padding: 5px;
-    margin-bottom: 8px;
-    font-weight: bold;
+    padding: 8px;
 }
 .info h2 {
-    font-size: 20px;
-    margin: 0 0 8px;
+    font-size: 18px;
 }
 .info p {
     font-size: 12px;
-    margin: 0;
 }
-.preco {
-    font-size: 17px;
-}
-.botao {
-    display: inline-block;
+.info a {
     background: #0754bd;
     color: white;
-    padding: 6px 12px;
+    padding: 6px;
     text-decoration: none;
-    font-weight: bold;
+    font-size: 11px;
 }
-.bloco-duplo {
+.blocos {
     display: flex;
-    gap: 10px;
+    gap: 8px;
     padding: 5px;
 }
 .bloco {
-    background: #e51d2a;
+    background: #ffe34c;
     border: 4px solid #e51d2a;
     width: 50%;
     padding: 5px;
+    font-size: 12px;
 }
-.titulo {
+.bloco h3 {
     background: #00a84f;
     text-align: center;
-    font-weight: bold;
-    padding: 4px;
-    margin-bottom: 5px;
-}
-.conteudo {
-    background: #ffe34c;
-    padding: 7px;
-    font-size: 11px;
-}
-.conteudo ul {
-    padding-left: 15px;
-    margin: 5px 0;
+    font-size: 12px;
+    padding: 5px;
 }
 .contato {
     background: #e51d2a;
-    margin: 8px 5px;
-    padding: 8px;
+    padding: 10px;
+    margin: 5px;
 }
 .contato h3 {
     background: #00a84f;
     text-align: center;
-    margin: 0 0 8px;
+    padding: 5px;
 }
-.linha {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    margin-bottom: 8px;
-}
-.linha label {
+form label {
+    display: block;
     background: #00a84f;
-    font-size: 11px;
-    font-weight: bold;
-    padding: 3px;
-    min-width: 58px;
+    padding: 4px;
+    margin-top: 8px;
+    font-size: 12px;
 }
 input, select, textarea {
+    width: 100%;
+    padding: 7px;
     background: #ffe34c;
     border: none;
-    padding: 6px;
-    min-width: 0;
-    width: 100%;
-    font-family: Arial;
 }
 textarea {
     height: 65px;
-    resize: vertical;
 }
-.mensagem-label {
-    background: #00a84f;
-    font-weight: bold;
-    padding: 4px;
-    margin-bottom: 4px;
-}
-.novidades {
-    background: #00a84f;
-    display: inline-block;
-    font-size: 11px;
-    margin-top: 8px;
-}
-.novidades input {
+form label input[type="checkbox"] {
     width: auto;
 }
 button {
-    display: block;
     background: #0754bd;
     color: white;
     border: none;
-    padding: 6px 10px;
-    font-weight: bold;
-    margin-top: 5px;
+    padding: 8px;
+    margin-top: 10px;
     cursor: pointer;
 }
 footer {
     background: #0754bd;
     text-align: center;
-    padding: 8px;
-    color: black;
-    font-size: 11px;
+    padding: 10px;
     font-weight: bold;
-}
-footer span {
-    background: #ffe34c;
-    padding: 3px 12px;
 }

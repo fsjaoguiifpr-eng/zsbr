@@ -1,16 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Tech Conecta</title>
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <div class="container">
             <header>
-                <div class="logo">TC</div>
+                <h2>TC</h2>
                 <nav>
                     <a href="#">Início</a>
                     <a href="#produto">Produto</a>
@@ -19,66 +17,56 @@
                 </nav>
             </header>
             <section class="principal" id="produto">
-                <div class="foto">FOTO DO<br>PRODUTO</div>
+                <div class="foto">
+                    <img src="./imaguems/teclado.webp" alt="Teclado sem fio">
+                </div>
                 <div class="info">
-                    <div class="amarelo">
-                        <h2>Teclado sem fio</h2>
-                    </div>
-                    <div class="amarelo">
-                        <p>Praticidade e conforto para estudar e trabalhar.</p>
-                    </div>
-                    <div class="amarelo preco">R$ 129,90</div>
-                    <a href="#contato" class="botao">Tenho interesse</a>
+                    <h2>Teclado sem fio</h2>
+                    <p>Praticidade e conforto para estudar e trabalhar.</p>
+                    <h3>R$ 129,90</h3>
+                    <a href="#contato">Tenho interesse</a>
                 </div>
             </section>
-            <section class="bloco-duplo">
+            <section class="blocos">
                 <div class="bloco">
-                    <div class="titulo">Características do produto</div>
-                    <div class="conteudo">
-                        <ul>
-                            <li>Conexão Bluetooth</li>
-                            <li>Teclas silenciosas</li>
-                            <li>Formato compacto</li>
-                        </ul>
-                    </div>
+                    <h3>Características do produto</h3>
+                    <p>
+                        Conexão Bluetooth<br>
+                        Teclas silenciosas<br>
+                        Formato compacto
+                    </p>
                 </div>
                 <div class="bloco" id="sobre">
-                    <div class="titulo">Sobre a loja</div>
-                    <div class="conteudo">A Tech Conecta é uma loja fictícia de acessórios de informática criada como projeto escolar.</div>
+                    <h3>Sobre a loja</h3>
+                    <p>A Tech Conecta é uma loja de acessórios de informática.</p>
                 </div>
             </section>
             <section class="contato" id="contato">
                 <h3>Entre em contato</h3>
                 <form>
-                    <div class="linha">
-                        <label for="nome">Nome</label>
-                        <input type="text" id="nome" name="nome">
-                    </div>
-                    <div class="linha">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email">
-                    </div>
-                    <div class="linha">
-                        <label for="produto-select">Produto</label>
-                        <select id="produto-select" name="produto">
-                                <option>Teclado sem fio</option>
-                                <option>Mouse sem fio</option>
-                                <option>Fone de ouvido</option>
-                        </select>
-                        <label for="quantidade">Quantidade</label>
-                        <input type="number" id="quantidade"name="quantidade" value="1" min="1">
-                    </div>
-                    <div class="mensagem-label">Mensagem</div>
-                    <textarea name="mensagem"placeholder="Escreva sua dúvida sobre o produto."></textarea>
-                    <div class="novidades">
-                        <input type="checkbox" id="novidades" name="novidades">
-                        <label for="novidades">Quero receber novidades.</label>
-                    </div>
+                    <label>Nome</label>
+                    <input type="text" placeholder="Digite seu nome">
+                    <label>E-mail</label>
+                    <input type="email" placeholder="Digite seu e-mail">
+                    <label>Produto</label>
+                    <select>
+                        <option>Teclado sem fio</option>
+                        <option>Mouse sem fio</option>
+                        <option>Fone de ouvido</option>
+                    </select>
+                    <label>Quantidade</label>
+                    <input type="number" value="1" min="1">
+                    <label>Mensagem</label>
+                    <textarea placeholder="Escreva sua mensagem"></textarea>
+                    <label>
+                        <input type="checkbox">
+                        Quero receber novidades.
+                    </label>
                     <button type="submit">Enviar mensagem</button>
                 </form>
             </section>
             <footer>
-                <span>Tech Conecta - 2026</span>
+                Tech Conecta - 2026
             </footer>
         </div>
     </body>
